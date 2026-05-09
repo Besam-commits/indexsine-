@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Smart Dashboard</title>
+
+  <!-- CSS FILE -->
+  <link rel="stylesheet" href="inter1.css">
+</head>
+
+<body>
+
+  <body>
+
+  <!-- LOGIN PAGE -->
+  <div class="login-page" id="loginPage">
+
+    <div class="login-box">
+      <h1>Smart Login 🚀</h1>
+
+      <form id="loginForm">
+
+        <input type="email" placeholder="Email" required>
+
+        <input type="password" placeholder="Password" required>
+
+        <button type="submit">Login</button>
+
+      </form>
+    </div>
+  </div>
+
+  <!-- DASHBOARD -->
+  <div class="dashboard hidden" id="dashboard">
+
+    <!-- NAVBAR -->
+    <nav>
+
+      <h1>Smart Dashboard ⚡</h1>
+
+      <div>
+        <button id="darkBtn">Dark / Light</button>
+
+        <button id="logoutBtn">Logout</button>
+      </div>
+
+    </nav>
+
+    <div class="main-layout">
+
+      <!-- SIDEBAR -->
+      <aside>
+
+        <button onclick="showPage('dashboardPage')">Dashboard</button>
+
+        <button onclick="showPage('batteryPage')">Battery</button>
+
+        <button onclick="showPage('storagePage')">Storage</button>
+
+        <button onclick="showPage('weatherPage')">Weather</button>
+
+        <button onclick="showPage('clockPage')">Clock</button>
+
+        <button onclick="showPage('calendarPage')">Calendar</button>
+
+        <button onclick="showPage('calculatorPage')">Calculator</button>
+
+        <button onclick="showPage('settingsPage')">Settings</button>
+
+      </aside>
+
+      <!-- MAIN CONTENT -->
+      <main>
+
+        <!-- DASHBOARD PAGE -->
+        <section id="dashboardPage" class="page active">
+
+          <div class="card-grid">
+
+            <div class="card">
+              <h2>Battery 🔋</h2>
+              <p id="batteryLevel">Loading...</p>
+            </div>
+
+            <div class="card">
+              <h2>Storage 💾</h2>
+              <p>128 GB Free</p>
+            </div>
+
+            <div class="card">
+              <h2>Weather 🌦</h2>
+              <p>26°C Cloudy ☁️</p>
+            </div>
+
+          </div>
+
+        </section>
+
+        <!-- BATTERY PAGE -->
+        <section id="batteryPage" class="page">
+
+          <div class="card">
+
+            <h1>Battery Information 🔋</h1>
+
+            <p id="batteryInfo">Loading...</p>
+
+          </div>
+
+        </section>
+
+        <!-- STORAGE -->
+        <section id="storagePage" class="page">
+
+          <div class="card">
+
+            <h1>Storage 💾</h1>
+
+            <p>Total Storage: 256 GB</p>
+
+            <p>Used Storage: 128 GB</p>
+
+            <p>Free Storage: 128 GB</p>
+
+          </div>
+
+        </section>
+
+        <!-- WEATHER -->
+        <section id="weatherPage" class="page">
+
+          <div class="card">
+
+            <h1>Weather 🌦</h1>
+
+            <p>26°C Cloudy ☁️</p>
+
+            <p>Humidity: 62%</p>
+
+            <p>Wind Speed: 11 km/h</p>
+
+          </div>
+
+        </section>
+
+        <!-- CLOCK -->
+        <section id="clockPage" class="page">
+
+          <div class="card">
+
+            <h1>Live Clock 🕒</h1>
+
+            <h2 id="clock"></h2>
+
+          </div>
+
+        </section>
+
+        <!-- CALENDAR -->
+        <section id="calendarPage" class="page">
+
+          <div class="card">
+
+            <h1>Calendar 📅</h1>
+
+            <h2 id="calendar"></h2>
+
+          </div>
+
+        </section>
+
+        <!-- CALCULATOR -->
+        <section id="calculatorPage" class="page">
+
+          <div class="card">
+
+            <h1>Calculator 🧮</h1>
+
+            <input type="text" id="calcDisplay" readonly>
+
+            <div class="calculator-grid">
+
+              <button onclick="pressCalc('C')">C</button>
+              <button onclick="pressCalc('7')">7</button>
+              <button onclick="pressCalc('8')">8</button>
+              <button onclick="pressCalc('9')">9</button>
+              <button onclick="pressCalc('/')">/</button>
+
+              <button onclick="pressCalc('4')">4</button>
+              <button onclick="pressCalc('5')">5</button>
+              <button onclick="pressCalc('6')">6</button>
+              <button onclick="pressCalc('*')">*</button>
+
+              <button onclick="pressCalc('1')">1</button>
+              <button onclick="pressCalc('2')">2</button>
+              <button onclick="pressCalc('3')">3</button>
+              <button onclick="pressCalc('-')">-</button>
+
+              <button onclick="pressCalc('0')">0</button>
+              <button onclick="pressCalc('.')">.</button>
+              <button onclick="pressCalc('=')">=</button>
+              <button onclick="pressCalc('+')">+</button>
+
+            </div>
+
+          </div>
+
+        </section>
+
+        <!-- SETTINGS -->
+        <section id="settingsPage" class="page">
+
+          <div class="card">
+
+            <h1>Settings ⚙</h1>
+
+            <p>Dark Mode Available</p>
+
+            <p>Notifications Enabled</p>
+
+          </div>
+
+        </section>
+
+      </main>
+
+    </div>
+
+  </div>
+
+  <!-- JAVASCRIPT FILE -->
+  <script src="script1.js"></script>
+
+</body>
+</html>
